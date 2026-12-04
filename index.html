@@ -14,6 +14,7 @@ a { color: #14594f; text-underline-offset: .15em; }
 figure { margin: 0; }
 figcaption { font-weight: 650; }
 video { width: 100%; height: auto; display: block; margin: .4rem 0; background: #112e30; border-radius: .3rem; }
+.samples img { display: block; width: 100%; max-width: 24rem; height: auto; border-radius: .3rem; }
 </style>
 </head>
 <body>
@@ -25,6 +26,21 @@ video { width: 100%; height: auto; display: block; margin: .4rem 0; background: 
 <p><a href="https://freeaigenerator.ai/studio/guest-image/?lang=en&amp;example=blue-teapot">Start with the blue teapot prompt</a> if you would like an example. You can edit the prompt before generating.</p>
 <h2>Trim an MP4</h2>
 <p><a href="https://freeaigenerator.ai/ai-video-generator/#trim">Open the local MP4 trimmer</a>. Choose your own video or the five-second blue mug sample, set the start and end times, and download your clip. Your video stays in your browser.</p>
+<section aria-labelledby="blue-mug">
+<h2 id="blue-mug">Wan 2.2 and Runway at four seconds</h2>
+<p>The blue mug clip in the trimmer came from an image-to-video test. Both models started with the same photo. We asked each for a slow camera move toward the mug while the price tag stayed still, and recorded one clip from each.</p>
+<div class="samples">
+<figure>
+<img src="media/wan-2-2-mug-4s.webp" width="384" height="384" loading="lazy" alt="A blue mug on a table, with a hand touching the white tag beside it.">
+<figcaption>Wan 2.2 at 4 seconds. A hand enters beside the mug.</figcaption>
+</figure>
+<figure>
+<img src="media/runway-mug-4s.webp" width="384" height="384" loading="lazy" alt="Close-up of the blue mug and its handle. The price tag is outside the frame.">
+<figcaption>Runway at 4 seconds. The tag has moved out of frame.</figcaption>
+</figure>
+</div>
+<p><a href="https://freeaigenerator.ai/compare-ai-video-models/#mug-comparison">Watch both clips and download the reference photo</a> to see how the framing changes from the first second.</p>
+</section>
 <section aria-labelledby="remove-audio">
 <h2 id="remove-audio">How to remove audio from an MP4</h2>
 <p>Play the original clip to hear three notes as the circles light up. The muted export shows the same five seconds of animation with the audio track removed.</p>
