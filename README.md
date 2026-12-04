@@ -35,6 +35,16 @@ The search result identifies the edit variant as `openai-gpt-image-2-6-flare-edi
 
 [Flare image generation and editing](https://freeaigenerator.ai/models/gpt-image-2-6-flare/) · [Alloy text to speech](https://freeaigenerator.ai/models/openai-tts-1-alloy/) · [Luna text generation](https://freeaigenerator.ai/models/gpt-6-luna/) · [OpenAPI 1.2 (JSON)](https://freeaigenerator.ai/developer-api.json)
 
+## Check an Alloy speech script before generating an MP3
+
+[Open the Alloy script checker](https://yan555999.github.io/freeaigenerator/alloy-script-check.html). Paste your script to count UTF-16 units under FreeAIGenerator’s published limit. The browser keeps the text on your device. To use the current model limit from a terminal, run this from a clone of the repository with Python 3:
+
+```sh
+python3 voice_preflight.py < script.txt
+```
+
+The command fetches the public model listing once and counts the input locally. It exits with 0 when the script fits, 1 for empty or oversized input, or 2 if it cannot complete the check. [Read the voice API request and download example](https://freeaigenerator.ai/ai-voice-generator-api/).
+
 ## Trim an MP4 in your browser
 
 [Open the MP4 trimmer](https://freeaigenerator.ai/ai-video-generator/#trim). Choose a video from your device or try the five-second blue mug sample. Set the start and end times, export the clip, and download it. Trimming runs locally, without an account or a video upload.

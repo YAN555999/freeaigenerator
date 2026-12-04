@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://yan555999.github.io/freeaigenerator/alloy-script-check.html">
+<title>Alloy text-to-speech script checker | FreeAIGenerator</title>
+<meta name="description" content="Check whether your text fits one FreeAIGenerator Alloy API request. Count UTF-16 units locally, try a recorded example, and find the MP3 request guide.">
+<style>
+:root { color-scheme:light dark; font-family:system-ui,sans-serif; line-height:1.55; }
+* { box-sizing:border-box; }
+body { max-width:46rem; padding:1.5rem clamp(1rem,4vw,2.5rem) 3.5rem; margin:0 auto; }
+h1 { font-size:clamp(1.9rem,6vw,2.7rem); line-height:1.12; letter-spacing:-.035em; margin:1.6rem 0 .7rem; }
+a { color:#174faa; text-underline-offset:.15em; }
+label { display:block; font-weight:650; margin-top:1.6rem; }
+textarea { display:block; width:100%; min-height:10rem; margin:.4rem 0 .55rem; padding:.8rem; border:1px solid #747c88; border-radius:.4rem; font:inherit; resize:vertical; }
+#status { display:block; margin:.5rem 0 1rem; min-height:1.6em; font-variant-numeric:tabular-nums; }
+#status[data-state="over"] { color:#a62714; }
+button { font:inherit; font-weight:600; border:1px solid #737c87; background:transparent; border-radius:.35rem; color:inherit; padding:.38rem .8rem; cursor:pointer; }
+:focus-visible { outline:3px solid #4683df; outline-offset:2px; }
+aside { border-top:1px solid #9299a4; margin-top:2.2rem; }
+@media (prefers-color-scheme:dark) { a { color:#9fc7ff; } #status[data-state="over"] { color:#ffab97; } }
+</style>
+</head>
+<body>
+<nav aria-label="Site"><a href="./">FreeAIGenerator tools</a></nav>
+<main>
+<h1>Will my script fit one Alloy voice request?</h1>
+<p>Paste the words you want Alloy to say. This checker counts them on your device and keeps the text in this tab.</p>
+<label for="script">Speech script</label>
+<textarea id="script" aria-describedby="count-rule" placeholder="Paste your script or try the recorded example." spellcheck="false"></textarea>
+<output for="script" id="status" aria-live="polite" aria-atomic="true"></output>
+<button id="sample" type="button" hidden>Use the recorded example</button>
+<noscript><p>Enable JavaScript for the counter, or use the Python checker linked below.</p></noscript>
+<p id="count-rule">The FreeAIGenerator API trims surrounding whitespace and counts UTF-16 units. A letter such as A or a character such as 茶 uses one unit. An emoji such as 🎧 uses two. Spaces and line breaks inside the script count. This text box uses a single line-feed character per line break. The command-line checker counts the exact line endings in your file.</p>
+<p><a href="https://freeaigenerator.ai/assets/alloy-export-sample.mp3">Listen to the recorded example (MP3)</a> · <a href="https://freeaigenerator.ai/ai-voice-generator-api/">Generate and download an MP3 with the voice API</a></p>
+<aside>
+<p>On December 4, 2026, the <a href="https://freeaigenerator.ai/api/v1/catalog/models/openai-tts-1-alloy">FreeAIGenerator Alloy listing</a> allowed 1,000 units and listed 3 site credits per successful generation. To generate audio, use a paid workspace API key and check its current quote.</p>
+<p>The <a href="voice_preflight.py" download>Python command-line checker</a> reads the current model listing each time it runs. Save the file and run <code>python3 voice_preflight.py &lt; script.txt</code>.</p>
+</aside>
+</main>
+<script>
+const limit = 1000;
+const scriptBox = document.getElementById('script');
+const statusBox = document.getElementById('status');
+const sampleButton = document.getElementById('sample');
+function updateCount() {
+  const used = scriptBox.value.trim().length;
+  statusBox.dataset.state = used > limit ? 'over' : 'within';
+  const units = value => value + (value === 1 ? ' unit' : ' units');
+  const action = used === 0 ? 'Enter some text to check.' : used > limit
+    ? 'Remove at least ' + units(used - limit) + '.'
+    : 'Fits one request. Remaining capacity: ' + units(limit - used) + '.';
+  statusBox.textContent = used + ' / 1,000 UTF-16 units. ' + action;
+}
+scriptBox.addEventListener('input', updateCount);
+sampleButton.addEventListener('click', () => {
+  scriptBox.value = 'Your audio export is ready. Open the file to listen, or save the MP3 for later.';
+  updateCount();
+  scriptBox.focus();
+});
+sampleButton.hidden = false;
+updateCount();
+</script>
+</body>
+</html>
