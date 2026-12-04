@@ -16,6 +16,7 @@ figure { margin: 0; }
 figcaption { font-weight: 650; }
 video { width: 100%; height: auto; display: block; margin: .4rem 0; background: #112e30; border-radius: .3rem; }
 .samples img { display: block; width: 100%; max-width: 24rem; height: auto; border-radius: .3rem; }
+#model-lookup + p + pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -25,6 +26,22 @@ video { width: 100%; height: auto; display: block; margin: .4rem 0; background: 
 <h2>Try a free AI image</h2>
 <p><a href="https://freeaigenerator.ai/ai-image-generator-no-signup/">Open the guest image generator</a>. Each browser can try one image every 30 days, subject to availability. Enter a description and save the resulting JPEG.</p>
 <p><a href="https://freeaigenerator.ai/studio/guest-image/?lang=en&amp;example=blue-teapot">Start with the blue teapot prompt</a> if you would like an example. You can edit the prompt before generating.</p>
+<section aria-labelledby="model-lookup">
+<h2 id="model-lookup">Find an API model by task</h2>
+<p>To edit an existing image, search the public catalog for “AI photo editor”, then look up the returned model ID. Both requests are read-only and work without a key.</p>
+<pre><code>curl -fsSG --data-urlencode 'q=AI photo editor' \
+  'https://freeaigenerator.ai/api/v1/catalog/search'
+
+curl -fsS \
+  'https://freeaigenerator.ai/api/v1/catalog/models/openai-gpt-image-2-6-flare-edit'</code></pre>
+<p>The search result identifies the edit variant as <code>openai-gpt-image-2-6-flare-edit</code>. Its details give the <code>image-edit</code> workflow, current site-credit cost, and documentation link. Submitting a job requires a paid-plan API key.</p>
+<ul>
+<li><a href="https://freeaigenerator.ai/models/gpt-image-2-6-flare/">Flare image generation and editing</a></li>
+<li><a href="https://freeaigenerator.ai/models/openai-tts-1-alloy/">Alloy text to speech</a></li>
+<li><a href="https://freeaigenerator.ai/models/gpt-6-luna/">Luna text generation</a></li>
+<li><a href="https://freeaigenerator.ai/developer-api.json">OpenAPI 1.2 (JSON)</a></li>
+</ul>
+</section>
 <h2>Trim an MP4</h2>
 <p><a href="https://freeaigenerator.ai/ai-video-generator/#trim">Open the local MP4 trimmer</a>. Choose your own video or the five-second blue mug sample, set the start and end times, and download your clip. Your video stays in your browser.</p>
 <section aria-labelledby="blue-mug">

@@ -8,6 +8,22 @@ This repository contains a public landing page for FreeAIGenerator.ai. Open the 
 
 For a starting point, [open the blue teapot prompt](https://freeaigenerator.ai/studio/guest-image/?lang=en&example=blue-teapot). You can edit it before generating. The image on the tool page is an earlier FLUX.1 schnell example. A new generation may look different.
 
+## Find an API model by task
+
+To edit an existing image, search the public catalog for “AI photo editor”, then look up the returned model ID. Both requests are read-only and work without a key.
+
+```sh
+curl -fsSG --data-urlencode 'q=AI photo editor' \
+  'https://freeaigenerator.ai/api/v1/catalog/search'
+
+curl -fsS \
+  'https://freeaigenerator.ai/api/v1/catalog/models/openai-gpt-image-2-6-flare-edit'
+```
+
+The search result identifies the edit variant as `openai-gpt-image-2-6-flare-edit`. Its details give the `image-edit` workflow, current site-credit cost, and documentation link. Submitting a job requires a paid-plan API key.
+
+[Flare image generation and editing](https://freeaigenerator.ai/models/gpt-image-2-6-flare/) · [Alloy text to speech](https://freeaigenerator.ai/models/openai-tts-1-alloy/) · [Luna text generation](https://freeaigenerator.ai/models/gpt-6-luna/) · [OpenAPI 1.2 (JSON)](https://freeaigenerator.ai/developer-api.json)
+
 ## Trim an MP4 in your browser
 
 [Open the MP4 trimmer](https://freeaigenerator.ai/ai-video-generator/#trim). Choose a video from your device or try the five-second blue mug sample. Set the start and end times, export the clip, and download it. Trimming runs locally, without an account or a video upload.
