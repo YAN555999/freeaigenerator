@@ -13,3 +13,9 @@ For a starting point, [open the blue teapot prompt](https://freeaigenerator.ai/s
 [Open the MP4 trimmer](https://freeaigenerator.ai/ai-video-generator/#trim). Choose a video from your device or try the five-second blue mug sample. Set the start and end times, export the clip, and download it. Trimming runs locally, without an account or a video upload.
 
 For current cloud video availability, see the [video workspace](https://freeaigenerator.ai/ai-video-generator/).
+
+### Remove sound and keep the full clip
+
+Download the [five-second original with three notes](https://yan555999.github.io/freeaigenerator/media/three-notes.mp4). In the trimmer, choose **Open MP4**, leave the selection at **0 to 5 seconds**, select **Remove audio**, then choose **Export MP4** and **Save clip**.
+
+The [muted export](https://yan555999.github.io/freeaigenerator/media/three-notes-muted.mp4) retains all five seconds. The original file is 46,370 bytes with H.264 video and AAC audio. The exported file is 23,179 bytes with the same H.264 video stream. [Play both clips side by side](https://yan555999.github.io/freeaigenerator/#remove-audio).
