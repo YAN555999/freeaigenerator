@@ -10,6 +10,17 @@ For a starting point, [open the blue teapot prompt](https://freeaigenerator.ai/s
 
 ## Find an API model by task
 
+Open a search in your browser:
+
+- [Find an image-editing model](https://freeaigenerator.ai/models/?q=AI%20photo%20editor#api-models)
+- [画像生成 API のモデルを探す](https://freeaigenerator.ai/models/?q=%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90%20api#api-models)
+- [查詢 AI 語音生成型號](https://freeaigenerator.ai/models/?q=ai%E8%AA%9E%E9%9F%B3%E7%94%9F%E6%88%90#api-models)
+- [找免費語音試聽](https://freeaigenerator.ai/models/?q=ai%E8%81%B2%E9%9F%B3%E7%94%9F%E6%88%90%E5%85%8D%E8%B2%BB#api-models)
+
+日本語の[料金と PNG 生成のリクエスト例](https://freeaigenerator.ai/ja/ai-image-generator-api/)では、必要なクレジットと API の呼び出し方を確認できます。
+
+[繁體中文語音指南](https://freeaigenerator.ai/zh-TW/ai-voice-generator/)提供 Kore 試聽。上面的免費語音搜尋連到 Alloy 的現成 MP3，使用 API 合成新語音需要付費方案的開發者金鑰。
+
 To edit an existing image, search the public catalog for “AI photo editor”, then look up the returned model ID. Both requests are read-only and work without a key.
 
 ```sh

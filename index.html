@@ -28,6 +28,14 @@ video { width: 100%; height: auto; display: block; margin: .4rem 0; background: 
 <p><a href="https://freeaigenerator.ai/studio/guest-image/?lang=en&amp;example=blue-teapot">Start with the blue teapot prompt</a> if you would like an example. You can edit the prompt before generating.</p>
 <section aria-labelledby="model-lookup">
 <h2 id="model-lookup">Find an API model by task</h2>
+<ul>
+<li><a lang="en" href="https://freeaigenerator.ai/models/?q=AI%20photo%20editor#api-models">Find an image-editing model</a></li>
+<li><a lang="ja" href="https://freeaigenerator.ai/models/?q=%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90%20api#api-models">画像生成 API のモデルを探す</a></li>
+<li><a lang="zh-Hant" href="https://freeaigenerator.ai/models/?q=ai%E8%AA%9E%E9%9F%B3%E7%94%9F%E6%88%90#api-models">查詢 AI 語音生成型號</a></li>
+<li><a lang="zh-Hant" href="https://freeaigenerator.ai/models/?q=ai%E8%81%B2%E9%9F%B3%E7%94%9F%E6%88%90%E5%85%8D%E8%B2%BB#api-models">找免費語音試聽</a></li>
+</ul>
+<p lang="ja">日本語の<a href="https://freeaigenerator.ai/ja/ai-image-generator-api/">料金と PNG 生成のリクエスト例</a>では、必要なクレジットと API の呼び出し方を確認できます。</p>
+<p lang="zh-Hant"><a href="https://freeaigenerator.ai/zh-TW/ai-voice-generator/">繁體中文語音指南</a>提供 Kore 試聽。上面的免費語音搜尋連到 Alloy 的現成 MP3，使用 API 合成新語音需要付費方案的開發者金鑰。</p>
 <p>To edit an existing image, search the public catalog for “AI photo editor”, then look up the returned model ID. Both requests are read-only and work without a key.</p>
 <pre><code>curl -fsSG --data-urlencode 'q=AI photo editor' \
   'https://freeaigenerator.ai/api/v1/catalog/search'
