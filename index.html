@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://yan555999.github.io/freeaigenerator/">
 <title>FreeAIGenerator.ai | Free AI image trial and MP4 trimmer</title>
-<meta name="description" content="Try the free AI image generator or trim an MP4 in your browser. Learn how to remove an audio track with a five-second practice clip and its muted export.">
+<meta name="description" content="Try the free AI image generator or trim an MP4 in your browser. Use a five-second practice clip to remove audio or keep the sound while trimming the middle two seconds.">
 <style>
 body { max-width: 52rem; margin: auto; padding: 1rem clamp(1rem, 4vw, 2.5rem) 3rem; color: #193432; font: 1rem/1.6 system-ui, sans-serif; }
 h1, h2 { line-height: 1.18; }
@@ -63,6 +63,16 @@ video { width: 100%; height: auto; display: block; margin: .4rem 0; background: 
 <li>Select <strong>Export MP4</strong>, then <strong>Save clip</strong>. Play the saved file to check the result.</li>
 </ol>
 <p>In this example, the original contains H.264 video and AAC audio (46,370 bytes). The export contains the identical H.264 video stream (23,179 bytes for the file). Both run for 5 seconds.</p>
+</section>
+<section aria-labelledby="keep-audio">
+<h2 id="keep-audio">Cut a two-second clip and keep the sound</h2>
+<p>Start with the <a href="media/three-notes.mp4" download>five-second practice MP4</a>. In the <a href="https://freeaigenerator.ai/ai-video-generator/#trim">browser trimmer</a>, open the file and set Start to 2 seconds and End to 4 seconds. Leave <strong>Remove audio</strong> unchecked. Choose <strong>Export MP4</strong>, then <strong>Save clip</strong>.</p>
+<figure>
+<figcaption id="middle-caption">The middle two seconds with the original sound</figcaption>
+<video controls playsinline preload="metadata" width="640" height="360" aria-labelledby="middle-caption" src="media/three-notes-middle-with-sound.mp4"></video>
+<a href="media/three-notes-middle-with-sound.mp4" download>Download the trimmed MP4 with sound</a>
+</figure>
+<p>Play the clip with the volume on. The circle marked E lights up first, followed by G. You should hear those two notes. The opening C is outside the selected range.</p>
 </section>
 </main>
 </body>

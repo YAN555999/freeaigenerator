@@ -23,3 +23,7 @@ For current cloud video availability, see the [video workspace](https://freeaige
 Download the [five-second original with three notes](https://yan555999.github.io/freeaigenerator/media/three-notes.mp4). In the trimmer, choose **Open MP4**, leave the selection at **0 to 5 seconds**, select **Remove audio**, then choose **Export MP4** and **Save clip**.
 
 The [muted export](https://yan555999.github.io/freeaigenerator/media/three-notes-muted.mp4) retains all five seconds. The original file is 46,370 bytes with H.264 video and AAC audio. The exported file is 23,179 bytes with the same H.264 video stream. [Play both clips side by side](https://yan555999.github.io/freeaigenerator/#remove-audio).
+
+### Keep the sound when trimming the middle two seconds
+
+Open the same five-second practice clip. Set Start to 2 seconds and End to 4 seconds. Leave **Remove audio** unchecked, export, and save the MP4. You should hear E followed by G as their circles light up. [Play the two-second result](https://yan555999.github.io/freeaigenerator/#keep-audio) or [download the trimmed MP4 with sound](https://yan555999.github.io/freeaigenerator/media/three-notes-middle-with-sound.mp4).
