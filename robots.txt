@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yan555999.github.io/freeaigenerator/sitemap.xml
