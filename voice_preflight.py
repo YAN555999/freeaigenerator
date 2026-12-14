@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 YAN555999
+# SPDX-License-Identifier: MIT
 """Check a UTF-8 script locally against the public FreeAIGenerator Alloy listing."""
 import json
 import sys

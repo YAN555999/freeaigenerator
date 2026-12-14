@@ -1,6 +1,10 @@
 # FreeAIGenerator.ai
 
-This repository contains a public landing page for FreeAIGenerator.ai. Open the hosted tools below to make an image or trim a video.
+This repository contains two tools for checking speech scripts and a public guide to FreeAIGenerator.ai. [Check a script in your browser or terminal](#check-an-alloy-speech-script-before-generating-an-mp3), or follow the guide below to generate an image or trim a video.
+
+## License
+
+The [MIT License](LICENSE) covers only the [browser checker](alloy-script-check.html), including its embedded JavaScript and CSS, and the [Python checker](voice_preflight.py). All other files, media, branding, and the hosted FreeAIGenerator.ai service are outside this grant.
 
 ## Generate an image without signing up
 
